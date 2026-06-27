@@ -11,7 +11,7 @@ Prerequisites:
 
 Requirements:
   Any exploit on 4.5x+
-  HEN 1.8 (you could get it from zecoxao's page) or any other kernel payload (it just need to have fPKG stuff and /data mount patches for ShellCore that I've posted recently)
+  HEN 1.9 (you could get it from zecoxao's page) or any other kernel payload (it just need to have fPKG stuff and /data mount patches for ShellCore that I've posted recently)
 
 Here is the first version of remote package installer that I made a few days ago, it have no GUI yet (it just displays a splash screen), but all the job could already be done via Web API that you could access remotely from your PC using any of available tools that you prefer: a custom web server or an application, NodeJS scripts, etc. No more need to use USB flash drives or external hard drives for your packages, everything could be done remotely.
 
@@ -86,3 +86,5 @@ Finding task id by content id and sub type:
 
 Task sub types:
   Game=6, AC=7, Patch=8, License=9
+6
+
